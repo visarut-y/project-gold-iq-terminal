@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PROJECT GOLD IQ Terminal v2.0</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="brand">PROJECT GOLD IQ</div>
+      <div class="tagline">Global Macro • Bond Stress • Gold Market View</div>
+    </div>
+    <div class="meta">
+      <div>Generated: 2026-06-11 06:10 (BKK)</div>
+      <div>Session: Morning Session</div>
+      <div>Mode: Deployable Web App</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs">
+      <button class="tab active" data-tab="overview">Overview</button>
+      <button class="tab" data-tab="yield">Yield Curve</button>
+      <button class="tab" data-tab="auction">Auction</button>
+      <button class="tab" data-tab="carry">Carry Risk</button>
+      <button class="tab" data-tab="report">Report</button>
+    </nav>
+
+    <section id="overview" class="page active">
+      <div class="grid kpis">
+        <div class="card"><span>Macro Regime</span><b class="red">Long-End Duration Stress</b><small>US30Y > 5.00%</small></div>
+        <div class="card"><span>IQ Score</span><b class="orange">74 / 100</b><small>Elevated Risk</small></div>
+        <div class="card"><span>Gold Status</span><b class="red">Liquidation Phase</b><small>XAU near major support</small></div>
+        <div class="card"><span>Credit</span><b class="green">Stable</b><small>HY OAS 2.78%</small></div>
+      </div>
+
+      <div class="grid two">
+        <div class="card">
+          <h2>Watchlist Snapshot</h2>
+          <table id="watchlistTable"></table>
+        </div>
+        <div class="card alert">
+          <h2>Alert Monitor</h2>
+          <p><b>Bond Stress:</b> US30Y remains above 5.00%.</p>
+          <p><b>Yen Risk:</b> USDJPY above 160 with JP10Y near 2.70%.</p>
+          <p><b>Credit:</b> HY OAS stable; no credit crisis confirmation.</p>
+          <p><b>Key View:</b> Bond market is currently the main driver.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="yield" class="page">
+      <div class="grid two">
+        <div class="card">
+          <h2>US Yield Curve: 10Y vs 30Y</h2>
+          <svg id="curveChart" viewBox="0 0 760 360"></svg>
+        </div>
+        <div class="card">
+          <h2>Curve Read</h2>
+          <p class="big red">+48 bps</p>
+          <p>US30Y remains materially above US10Y, showing long-end term premium pressure.</p>
+          <table id="curveTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <section id="auction" class="page">
+      <div class="card">
+        <h2>Treasury Auction Monitor</h2>
+        <table id="auctionTable"></table>
+        <p class="note"><b>Interpretation:</b> 10Y demand is strong, while 30Y demand is weaker. Stress is concentrated in long-duration assets.</p>
+      </div>
+    </section>
+
+    <section id="carry" class="page">
+      <div class="grid kpis">
+        <div class="card"><span>USDJPY</span><b class="red">160.56</b><small>MOF intervention zone</small></div>
+        <div class="card"><span>JP10Y</span><b class="red">2.69%</b><small>BOJ stress zone</small></div>
+        <div class="card"><span>Carry Risk</span><b class="red">88 / 100</b><small>Pre-unwind risk</small></div>
+        <div class="card"><span>Trigger</span><b class="orange">USDJPY 160+</b><small>Watch for sudden reversal</small></div>
+      </div>
+      <div class="card">
+        <h2>Carry Trade Risk Map</h2>
+        <p>Risk rises when USDJPY remains above 160 while JP10Y stays near 2.70% and US30Y remains above 5.00%.</p>
+        <p>A sudden MOF intervention or BOJ hawkish signal could trigger rapid yen strengthening and cross-asset volatility.</p>
+      </div>
+    </section>
+
+    <section id="report" class="page">
+      <div class="card">
+        <h2>Watchlist Analyst Report Generator</h2>
+        <table>
+          <tr><th>Section</th><th>Latest Auto-Fill</th></tr>
+          <tr><td>Market Intelligence Summary</td><td>Long-End Duration Stress</td></tr>
+          <tr><td>Macro Assessment</td><td>Bond Stress, not Credit Crisis</td></tr>
+          <tr><td>Risk Level</td><td>4 / 5</td></tr>
+          <tr><td>IQ Score</td><td>74 / 100</td></tr>
+          <tr><td>Key Trigger</td><td>US30Y 5.00% threshold</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>PROJECT GOLD IQ Terminal v2.0 — Research / Intelligence product only. Not investment advice.</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
